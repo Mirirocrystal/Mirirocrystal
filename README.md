@@ -1,13 +1,39 @@
-#  Hi there👋 
 
- I'm Crystal,a UJ graduate in BSc in Mathematical Sciences, Mathematics and Statistics, and Computer Science🎓
- 
-💻 I'm a tech enthusiast passionate about software development, data science, and exploring how technology can solve real-world problems.
+# Hi there 👋 I'm Crystal
 
-📊 I enjoy working with data, building solutions through programming, and continuously expanding my technical skills.
+# Computer Science Student | Java Developer | Problem Solver
 
-🔐 I'm currently exploring the field of Cybersecurity, developing my knowledge of information security, digital protection, and emerging security technologies.
+I’m a UJ graduate in BSc in Mathematical Sciences, Mathematics and Statistics, and Computer Science🎓 passionate about building software solutions that solve real-world problems through:
+Graph Theory
+Algorithms
+Backend Development
+Statistical Modelling
+Disaster Relief Routing
 
-🚀 I'm committed to continuous learning, strengthening my technical skills, and building projects that reflect my growth in the tech industry.
 
-Let's connect and build something meaningful!
+
+## Currently Working On
+Disaster Relief Routing System
+Pathfinding Algorithms
+Java Data Structures Projects
+Statistical Computing
+
+
+
+## Tech Stack
+Java
+Git & GitHub
+R
+Data Structures & Algorithms
+
+
+
+## Goals for 2026
+ Contribute to Open Source
+ Build Full Stack Projects
+ Improve System Design Skills
+ Land a Software Engineering Internship
+
+
+## Connect With Me
+LinkedIn: [linkedin.com/in/crystal-mawoneke-9b495240b]
