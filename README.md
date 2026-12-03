@@ -1,16 +1,13 @@
-## Hi there 👋
+#  Hi there👋 
 
-<!--
-**Mirirocrystal/Mirirocrystal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ I'm Crystal,a UJ graduate in BSc in Mathematical Sciences, Mathematics and Statistics, and Computer Science🎓
+ 
+💻 I'm a tech enthusiast passionate about software development, data science, and exploring how technology can solve real-world problems.
 
-Here are some ideas to get you started:
+📊 I enjoy working with data, building solutions through programming, and continuously expanding my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔐 I'm currently exploring the field of Cybersecurity, developing my knowledge of information security, digital protection, and emerging security technologies.
+
+🚀 I'm committed to continuous learning, strengthening my technical skills, and building projects that reflect my growth in the tech industry.
+
+Let's connect and build something meaningful!
